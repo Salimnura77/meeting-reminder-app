@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Meeting Scheduler - React Project
 
 A simple React application for managing and scheduling meetings. The project demonstrates the use of React components, props, state management, and event handlers.
@@ -256,3 +257,7 @@ This project is open source and available for learning purposes.
 ## Author
 
 Created as a demonstration of React fundamentals.
+=======
+# meeting-reminder-app
+react project. a app that helps to schedule meetings 
+>>>>>>> 7764b957cc70e5e23de63c74a6aa4b87ec7c36bb
